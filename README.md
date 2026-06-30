@@ -17,7 +17,7 @@ Mock API
 Shared Preferences
 
 🚀 Getting Started
-git clone https://github.com/username/pretty_things.git
+git clone https://github.com/nabillaaaputri/pretty_things_frontend.git
 
 cd pretty_things
 
